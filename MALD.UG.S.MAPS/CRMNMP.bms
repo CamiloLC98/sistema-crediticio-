@@ -1,0 +1,86 @@
+CRMNMP   DFHMSD TYPE=DSECT,MODE=INOUT,TERM=ALL,STORAGE=AUTO,LANG=COBOL
+CRMNMP   DFHMDI SIZE=(24,80),LINE=1,COLUMN=1,COLOR=GREEN,HILIGHT=OFF,  X
+               MAPATTS=(COLOR,HILIGHT),DSATTS=HILIGHT,CTRL=FREEKB
+
+*        ---SECCION TEXTO ENCAVEZADO---
+         DFHMDF POS=(2,5),LENGTH=78,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM),  X
+               INITIAL='-----------------------------------------------X
+               ------------------------'
+         DFHMDF POS=(3,8),LENGTH=36,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM),  X
+               INITIAL='SISTEMA DE CREDITOS - MENU PRINCIPAL'
+         DFHMDF POS=(4,5),LENGTH=78,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM),  X
+               INITIAL='-----------------------------------------------X
+               ------------------------'               
+*        ---SECCION TEXTO USUARIO---
+         DFHMDF POS=(7,5),LENGTH=8,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM),   X
+               INITIAL='Usuario:'
+         DFHMDF POS=(7,30),LENGTH=9,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM),  X
+               INITIAL='Terminal:'
+         DFHMDF POS=(8,5),LENGTH=78,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM),  X
+               INITIAL='-----------------------------------------------X
+               ------------------------'    
+
+*        ---SECCION TEXTO MENU---
+         DFHMDF POS=(10,5),LENGTH=36,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='1 - Crear Cliente .......... (CRCL)'                 
+         DFHMDF POS=(11,5),LENGTH=36,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='2 - Crear Credito .......... (CRDC)'
+         DFHMDF POS=(12,5),LENGTH=36,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='3 - Consulta Cliente ....... (CL01)'
+         DFHMDF POS=(13,5),LENGTH=36,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='4 - Consulta Credito ....... (CR01)'
+         DFHMDF POS=(14,5),LENGTH=36,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='5 - Pago de Cuotas ......... (PG01)'
+         DFHMDF POS=(15,5),LENGTH=36,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='6 - Listado Morosos ........ (LM01)'
+         DFHMDF POS=(16,5),LENGTH=36,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='7 - Auditoria / Logs ....... (AU01)'
+         DFHMDF POS=(17,5),LENGTH=36,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='8 - Ejecutar / Monitor Batch (BM01)'
+
+*        ---SECCION TEXTO MENSAJE---
+         DFHMDF POS=(19,5),LENGTH=78,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='-----------------------------------------------X
+               ------------------------'
+         DFHMDF POS=(20,5),LENGTH=8,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM),  X
+               INITIAL='Mensaje:'
+         DFHMDF POS=(21,5),LENGTH=78,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='-----------------------------------------------X
+               ------------------------'
+
+*        ---SECCION TEXTO NAVEGACION---
+         DFHMDF POS=(22,5),LENGTH=28,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='PF3=Salir  PF1=Seleccionar:'
+         DFHMDF POS=(23,5),LENGTH=78,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='-----------------------------------------------x
+               ------------------------'
+
+*        ---SECCION INPUT USUARIO---
+         DFHMDF POS=(7,14),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL,  x
+               INITIAL='['
+USUARIO  DFHMDF POS=(7,16),LENGTH=8,ATTRB=(UNPROT,NORM,NUM,IC),        X
+               COLOR=NEUTRAL
+         DFHMDF POS=(7,25),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL,  X
+               INITIAL=']' 
+
+*        ---SECCION INPUT TERMINAL---
+         DFHMDF POS=(7,39),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL,  x
+               INITIAL='['
+TERMINAL DFHMDF POS=(7,41),LENGTH=4,ATTRB=(ASKIP,PROT),                X
+               COLOR=NEUTRAL
+         DFHMDF POS=(7,46),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL,  X
+               INITIAL=']'    
+
+*        ---SECCION INPUT SELECCIONAR---
+SELEC    DFHMDF POS=(22,33),LENGTH=1,ATTRB=(UNPROT,NORM,NUM),          X
+               COLOR=NEUTRAL,INITIAL='_'  
+
+*        ---SECCION OUTPUT MENSAJE---
+         DFHMDF POS=(20,14),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL, X
+               INITIAL='['
+MENSAJE  DFHMDF POS=(20,16),LENGTH=60,ATTRB=ASKIP,COLOR=NEUTRAL
+         DFHMDF POS=(20,77),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL, X
+               INITIAL=']'         
+
+         DFHMSD TYPE=FINAL
+         END      

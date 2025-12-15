@@ -1,0 +1,125 @@
+CL01MP   DFHMSD TYPE=DSECT,MODE=INOUT,TERM=ALL,STORAGE=AUTO,LANG=COBOL
+CL01MP   DFHMDI SIZE=(24,80),LINE=1,COLUMN=1,COLOR=GREEN,HILIGHT=OFF,  X
+               MAPATTS=(COLOR,HILIGHT),DSATTS=HILIGHT,CTRL=FREEKB
+
+*        ---SECCION TEXTO ENCAVEZADO---
+         DFHMDF POS=(2,5),LENGTH=48,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM),  X
+               INITIAL='-----------------------------------------------X
+               -'
+         DFHMDF POS=(3,13),LENGTH=16,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='CONSULTA CLIENTE'
+         DFHMDF POS=(4,5),LENGTH=48,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM),  X
+               INITIAL='-----------------------------------------------X
+               -'             
+
+*        ---SECCION  USUARIO---
+         DFHMDF POS=(6,5),LENGTH=8,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM),   X
+               INITIAL='Usuario:'
+         DFHMDF POS=(6,14),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL,  X
+               INITIAL='['
+USUARIO  DFHMDF POS=(6,16),LENGTH=8,ATTRB=(UNPROT,NORM,NUM),           X
+               COLOR=NEUTRAL
+         DFHMDF POS=(6,25),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL,  X
+               INITIAL=']' 
+
+*        ---SECCION  TIPO DOC---
+         DFHMDF POS=(7,5),LENGTH=9,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM),   X
+               INITIAL='Tipo Doc:'
+         DFHMDF POS=(7,15),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL,  X
+               INITIAL='['
+TIPO_DOC DFHMDF POS=(7,17),LENGTH=2,ATTRB=(UNPROT,NORM,NUM,IC),        X
+               COLOR=NEUTRAL,INITIAL='__'
+         DFHMDF POS=(7,20),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL,  X
+               INITIAL=']' 
+
+*        ---SECCION  NUM DOC---
+         DFHMDF POS=(7,24),LENGTH=8,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM),  X
+               INITIAL='Num Doc:'
+         DFHMDF POS=(7,33),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL,  X
+               INITIAL='['
+NUM_DOC  DFHMDF POS=(7,35),LENGTH=10,ATTRB=(UNPROT,NORM,NUM),          X
+               COLOR=NEUTRAL,INITIAL='__________'
+         DFHMDF POS=(7,46),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL,  X
+               INITIAL=']' 
+
+         DFHMDF POS=(8,5),LENGTH=48,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM),  X
+               INITIAL='-----------------------------------------------X
+               -' 
+
+*        ---SECCION  NOMBRE---
+         DFHMDF POS=(10,5),LENGTH=7,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM),  X
+               INITIAL='Nombre:'
+         DFHMDF POS=(10,17),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL, X
+               INITIAL='['
+NOMBRE   DFHMDF POS=(10,19),LENGTH=32,ATTRB=(UNPROT,NORM,NUM),         X
+               COLOR=NEUTRAL,INITIAL='________________________________'
+         DFHMDF POS=(10,52),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL, X
+               INITIAL=']' 
+
+*        ---SECCION  DIRECCION---
+         DFHMDF POS=(11,5),LENGTH=10,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='Direccion:'
+         DFHMDF POS=(11,17),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL, X
+               INITIAL='['
+DRECCION DFHMDF POS=(11,19),LENGTH=32,ATTRB=(UNPROT,NORM,NUM),         X
+               COLOR=NEUTRAL,INITIAL='________________________________'
+         DFHMDF POS=(11,52),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL, X
+               INITIAL=']' 
+
+*        ---SECCION  TELEFONO---
+         DFHMDF POS=(12,5),LENGTH=9,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM),  X
+               INITIAL='Telefono:'
+         DFHMDF POS=(12,17),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL, X
+               INITIAL='['
+TELEFONO DFHMDF POS=(12,19),LENGTH=10,ATTRB=(UNPROT,NORM,NUM),         X
+               COLOR=NEUTRAL,INITIAL='__________'
+         DFHMDF POS=(12,30),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL, X
+               INITIAL=']' 
+
+*        ---SECCION  ESTADO---
+         DFHMDF POS=(13,5),LENGTH=10,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='Documento:'
+         DFHMDF POS=(13,17),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL, X
+               INITIAL='['
+DCUMENTO DFHMDF POS=(13,19),LENGTH=10,ATTRB=(UNPROT,NORM,NUM),         X
+               COLOR=NEUTRAL,INITIAL='_________'
+         DFHMDF POS=(13,30),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL, X
+               INITIAL=']' 
+
+*        ---SECCION  FECHA ALTA---
+         DFHMDF POS=(14,5),LENGTH=11,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='Fecha Alta:'
+         DFHMDF POS=(14,17),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL, X
+               INITIAL='['
+FECHA_A  DFHMDF POS=(14,19),LENGTH=10,ATTRB=(UNPROT,NORM,NUM),         X
+               COLOR=NEUTRAL,INITIAL='__________'
+         DFHMDF POS=(14,30),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL, X
+               INITIAL=']' 
+
+         DFHMDF POS=(16,5),LENGTH=48,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='-----------------------------------------------X
+               -' 
+
+*        ---SECCION MENSAJE---
+         DFHMDF POS=(17,5),LENGTH=8,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM),  X
+               INITIAL='Mensaje:'
+         DFHMDF POS=(17,14),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL, X
+               INITIAL='['
+MENSAJE  DFHMDF POS=(17,16),LENGTH=35,ATTRB=ASKIP,COLOR=NEUTRAL
+         DFHMDF POS=(17,52),LENGTH=1,ATTRB=(ASKIP,NORM),COLOR=NEUTRAL, X
+               INITIAL=']'
+
+         DFHMDF POS=(18,5),LENGTH=48,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='-----------------------------------------------X
+               -' 
+
+         DFHMDF POS=(19,5),LENGTH=48,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='[PF1=Consultar]    [PF2=Limpiar]    [PF3=Menu] X
+               '  
+
+         DFHMDF POS=(20,5),LENGTH=48,COLOR=NEUTRAL,ATTRB=(ASKIP,NORM), X
+               INITIAL='-----------------------------------------------X
+               -' 
+
+         DFHMSD TYPE=FINAL
+         END
